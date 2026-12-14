@@ -1,0 +1,6 @@
+{
+  "name": "Battleground: Offline 4-Bot Tactical Royale",
+  "description": "An offline tactical battle royale shooter where you drop into a shrinking combat zone and fight against 4 intelligent AI bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
